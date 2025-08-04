@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popup Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+      text-align: center;
+    }
+    .popup {
+      width: 320px;
+      background: linear-gradient(to bottom, #ffb84d, #ff9933);
+      padding: 20px;
+      border-radius: 15px;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    .popup img {
+      width: 50px;
+      margin-bottom: 10px;
+    }
+    .popup input, .popup select {
+      width: 90%;
+      padding: 8px;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: none;
+    }
+    .popup button {
+      padding: 8px 15px;
+      margin: 5px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .save-btn {
+      background-color: #007bff;
+      color: white;
+    }
+    .close-btn {
+      background-color: #dc3545;
+      color: white;
+    }
+
+    /* 🌟 Glowing Header Animation */
+    .glow-text {
+      color: #000;
+      font-weight: bold;
+      text-shadow: 0 0 5px #fff, 0 0 10px #ff0, 0 0 20px #ff9900, 0 0 40px #ff6600;
+      animation: glow 1.5s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #fff, 0 0 10px #ff0, 0 0 20px #ff9900; }
+      to { text-shadow: 0 0 20px #fff, 0 0 30px #ff0, 0 0 50px #ff6600; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="popup">
+  <h3 class="glow-text">Only Buy From @zihadvai777</h3>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram">
+  
+  <input type="text" placeholder="Leaderboard Name">
+  <input type="text" placeholder="Leaderboard Balance">
+  <input type="text" value="1690" placeholder="Mid Position">
+  <input type="text" value="789345" placeholder="Maximum Position">
+  
+  <select>
+    <option>🌎 Select Country</option>
+    <option>🇧🇩 Bangladesh</option>
+    <option>🇮🇳 India</option>
+    <option>🇵🇰 Pakistan</option>
+    <option>🇳🇵 Nepal</option>
+    <option>🇱🇰 Sri Lanka</option>
+    <option>🇲🇲 Myanmar</option>
+    <option>🇨🇳 China</option>
+    <option>🇯🇵 Japan</option>
+    <option>🇰🇷 South Korea</option>
+    <option>🇹🇭 Thailand</option>
+    <option>🇻🇳 Vietnam</option>
+    <option>🇮🇩 Indonesia</option>
+    <option>🇲🇾 Malaysia</option>
+    <option>🇸🇬 Singapore</option>
+    <option>🇵🇭 Philippines</option>
+    <option>🇰🇭 Cambodia</option>
+    <option>🇱🇦 Laos</option>
+    <option>🇧🇷 Brazil</option>
+    <option>🇦🇷 Argentina</option>
+    <option>🇨🇱 Chile</option>
+    <option>🇵🇪 Peru</option>
+    <option>🇲🇽 Mexico</option>
+    <option>🇨🇴 Colombia</option>
+    <option>🇺🇸 United States</option>
+    <option>🇨🇦 Canada</option>
+    <option>🇬🇧 United Kingdom</option>
+    <option>🇩🇪 Germany</option>
+    <option>🇫🇷 France</option>
+    <option>🇮🇹 Italy</option>
+    <option>🇪🇸 Spain</option>
+    <option>🇵🇹 Portugal</option>
+    <option>🇳🇱 Netherlands</option>
+    <option>🇧🇪 Belgium</option>
+    <option>🇨🇭 Switzerland</option>
+    <option>🇸🇪 Sweden</option>
+    <option>🇳🇴 Norway</option>
+    <option>🇩🇰 Denmark</option>
+    <option>🇫🇮 Finland</option>
+    <option>🇵🇱 Poland</option>
+    <option>🇨🇿 Czechia</option>
+    <option>🇦🇹 Austria</option>
+    <option>🇭🇺 Hungary</option>
+    <option>🇬🇷 Greece</option>
+    <option>🇷🇴 Romania</option>
+    <option>🇧🇬 Bulgaria</option>
+    <option>🇷🇺 Russia</option>
+    <option>🇺🇦 Ukraine</option>
+    <option>🇹🇷 Turkey</option>
+    <option>🇸🇦 Saudi Arabia</option>
+    <option>🇦🇪 UAE</option>
+    <option>🇶🇦 Qatar</option>
+    <option>🇧🇭 Bahrain</option>
+    <option>🇰🇼 Kuwait</option>
+    <option>🇴🇲 Oman</option>
+    <option>🇮🇱 Israel</option>
+    <option>🇿🇦 South Africa</option>
+    <option>🇳🇬 Nigeria</option>
+    <option>🇪🇬 Egypt</option>
+    <option>🇲🇦 Morocco</option>
+    <option>🇹🇳 Tunisia</option>
+    <option>🇰🇪 Kenya</option>
+    <option>🇪🇹 Ethiopia</option>
+    <option>🇬🇭 Ghana</option>
+    <option>🇺🇬 Uganda</option>
+    <option>🇦🇺 Australia</option>
+    <option>🇳🇿 New Zealand</option>
+  </select>
+  
+  <input type="text" value="39000" placeholder="Demo Balance Settings">
+  
+  <button class="save-btn">Save Settings</button>
+  <button class="close-btn" onclick="this.parentNode.remove()">Close</button>
+  
+  <p style="font-size: 12px; margin-top:10px;">
+    Lynx Comet Mirage Drift Strike Pulse Drift Blizzard Quotex Blitz Blitz
+  </p>
+</div>
+
+</body>
+</html>
